@@ -1,0 +1,705 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@property --angle{
+    syntax: "<angle>" ;
+    initial-value: 0deg;
+    inherits: false;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+:root{
+    --corfunddo: #2B2118;
+    --corfundoblck: #29231E;
+    --laranja: #FFAB77;
+    --texto: #FFEBE8;
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+    border: 0px;
+    box-sizing: border-box;
+    font-family: Poppins;
+    background-color: #2B2118;
+    
+}
+
+main{
+    display: flex;
+    text-align: center;
+}
+
+p {
+    margin-top: 10px;
+    margin-left: 10px;
+    font-size: 20px;
+    color: white;
+    text-align: center;
+    text-shadow: 0px 20px 20px black;
+    margin-right: 30px;
+}
+
+h3 {
+    color: white;
+    text-align: center;
+    margin-top: 30px;
+    
+
+}
+
+
+.search {
+    display: flex;
+    align-items: center;
+    border: 1px solid #FFAB77;
+    background-color: #2B2118;
+    margin: 20px 50px;
+    border: 20px;
+    padding: 30px 20px;
+    border-radius: 50px;
+    
+    
+}
+
+input {
+    position: relative;
+    background-color: #29231E;
+    border-radius: 10px;
+    padding: 10px;
+    outline: solid 1px #ffa861;
+    width: 500px;
+    color: white;
+    box-shadow: 0 0 20px #ffab7777;
+    transition: 0.4s;
+
+
+}
+
+
+input:hover {
+    background-color: #ffa861;
+    color: #2B2118;
+    box-shadow: 
+    0 0 20px #FFAB77
+    0 0 40px #FFAB77
+    0 0 80px #FFAB77;
+    transform: translateY(-3px);
+}
+
+
+    
+
+.material-symbols-outlined{
+    color: #ffa861;
+    padding: 5px;
+    
+    
+}
+
+
+li{
+    font-weight: bolder;
+    display: flex;
+    padding-bottom: 20px;
+    margin-left:60vw;
+    transform: translateY(-100px);
+}
+
+ul{
+    padding: 20px 18px;
+    color: white;
+    margin-left: 20px;
+    
+}
+
+#Dev {
+    font-size: 70px;
+    background:linear-gradient(to right, #ffa861,  rgb(255, 255, 255) 70%);
+    background-clip: 
+    text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0px 0px 20px #ffa8615b;
+    
+
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.btn {
+    position: relative;
+    font-size: 20px;
+    text-decoration: none;
+    border: 1px solid #FFAB77;
+    border-radius: 50px;
+    overflow: hidden;
+    transition: 0.4s;
+    box-shadow: 0 0 20px #ffab7769;
+    
+}
+
+.btn::before {
+    content:"";
+    position: absolute;
+    inset: 0;
+    background-color: #FFAB77;
+    transform: translateX(-100%);
+    transition: 0.4s;
+    z-index: -1;
+}
+
+.btn:hover::before {
+    transform: translateX(0);
+}
+
+.btn:hover {
+    color: #2B2118;
+    box-shadow: 
+    0 0 20px #FFAB77
+    0 0 40px #FFAB77
+    0 0 80px #FFAB77;
+    transform: translateY(-3px);
+    cursor: pointer;
+}
+
+img {
+    border-radius: 30px;
+    margin-right: 30px;
+    box-shadow: 0px 0px 20px black;
+
+}
+
+span {
+    color: #ffa861;
+    text-shadow: 0px 0px 20px #ffa86186;
+}
+
+aside > h1 {
+    font-size: 50px;
+    color: white;
+    text-align: center;
+    margin-top: 200px;
+    text-shadow: 0px 0px 20px rgba(0, 0, 0, 0.685);
+}
+
+aside p {
+    font-size: 20px;
+}
+
+h2 {
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+article{
+    display: flex;
+    margin-top: 50px;
+    margin-bottom: 100px;
+    
+    
+}
+
+article  h2 {
+    background-color: #29231E;
+    
+}
+
+article  p {
+    background-color: #29231E;
+}
+
+#web{
+    background-color: #29231E;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.432); 
+    transition: 0.4s;
+    position: relative;
+}
+
+
+#softw {
+    background-color: #29231E;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.432); 
+    transition: 0.4s;
+}
+
+#app {
+    background-color: #29231E;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.432); 
+    transition: 0.4s;
+}
+
+
+#web:hover {
+    cursor: pointer;
+    transform: translateY(-10px);
+}
+
+#softw:hover {
+    cursor: pointer;
+    transform: translateY(-10px);
+}
+
+#app:hover {
+    cursor: pointer;
+    transform: translateY(-10px);
+}
+
+.asi img {
+    justify-items: center;
+}
+
+.usp-c {
+    display: block;
+}
+
+@keyframes spin{
+    from{
+        --angle: 0deg;
+
+    }
+
+    to{
+        --angle: 360deg;
+
+    }
+}
+
+#artic {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#artic p {
+    background-color: #2B2118;
+    text-align: center;
+    
+}
+
+#artic h2 {
+    background-color: #2B2118;
+    text-align: center;
+}
+
+.usp-c img{
+    text-align: center;
+    border-radius: 20px;
+    margin-left: 20px;
+    margin-top: 30px;
+}
+
+.usp-c {
+    text-align: center;
+}
+
+.fatec-c {
+    text-align: center;
+}
+
+
+
+.fatec-c img {
+    text-align: center;
+    border-radius: 20px;
+    margin-top: 40px;
+    
+   
+    
+}
+
+.fiap-c {
+    text-align: center;
+}
+
+.fiap-c img {
+    text-align: center;
+    border-radius: 20px;
+    margin-top: 40px;
+
+}
+
+#usp-t{
+    text-align: center;
+    background:linear-gradient(to right,  #0655ff 20%,  rgb(255, 253, 145) 70%);
+    background-clip: 
+    text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0px 0px 20px #0655ff8f;
+}
+
+#fatec-t {
+    text-align: center;
+    background:linear-gradient(to right, #ff0000,  rgb(65, 82, 102) 80%);
+    background-clip: 
+    text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0px 0px 20px #ff00008f;
+}
+
+#fiap-t{
+    text-align: center;
+    background:linear-gradient(to right, #97074f 40%,  rgb(255, 255, 255) 60%);
+    background-clip: 
+    text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0px 0px 20px #97074f8e;
+}
+
+#articl {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#articl p {
+    background-color: #2B2118;
+    text-align: center;
+    
+}
+
+#articl h2 {
+    background-color: #2B2118;
+    text-align: center;
+}
+
+#senai-t {
+    text-align: center;
+    background:linear-gradient(to right, #ff0000 40%,  rgb(255, 255, 255) 60%);
+    background-clip: 
+    text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0px 0px 20px #ff00008e;
+
+}
+
+#senac-t {
+    text-align: center;
+    background:linear-gradient(to right, #3b48ff 40%,  rgb(231, 160, 7) 55%);
+    background-clip: 
+    text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0px 0px 20px #415ee28e;
+}
+
+.senai-c img{
+    margin-top: 50px;
+    text-align: center;
+    justify-content: center;
+}
+
+.senac-c {
+    text-align: center;
+    justify-content: center;
+}
+
+.senac-c img{
+    margin-top: 50px;
+    text-align: center;
+    justify-content: center;
+}
+
+.graf {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.graf img {
+    margin-top: 150px;
+    box-shadow: none;
+    max-width: 100%;
+    max-height: 100%;
+    margin-bottom: 50px;
+    
+}
+
+#articlo li {
+    font-weight: normal;
+    display: flex;
+    transform: translateY(0px);
+    margin: 0px;
+    padding: 0px;
+    list-style-type: circle;
+    text-shadow: 0px 0px 20px rgba(0, 0, 0, 0.712);
+    text-decoration: white;
+    
+    
+    
+}
+
+.diaddia li {
+    list-style-type:circle; 
+    color: white;
+    margin: 20px;
+    text-decoration: white;
+}
+
+
+
+h4{
+    font-size: 20px;
+    color: white;
+    text-align: start;
+    margin-left: 1vw;
+}
+#articlo {
+    display: flex;
+}
+
+#articlo p {
+    background-color: #2B2118;
+    text-align: justify;
+    
+}
+
+#articlo h3 {
+    background-color: #2B2118;
+    text-align: center;
+}
+
+#faixa-salarial {
+    transition: ease-in;
+}
+
+@media (max-width: 1295px) {
+    nav li {
+        display: block;
+        
+    }
+
+    nav li ul {
+        margin-top: 20px;
+    }
+
+    nav li ul {
+        content:"";
+    }
+}
+
+
+
+@media (max-width: 1009px) {
+    nav li {
+        display: none;
+    }
+
+    #artic {
+        display: block;
+        
+    }
+
+    #facul h1 {
+        font-size: 50px;
+        margin: 10px;
+        
+    
+    }
+
+    .usp-c {
+        margin-bottom: 50px;
+    }
+
+    .fatec-c {
+        text-align: center;
+        
+    }
+
+    .fatec-c img {
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+
+    .fiap-c {
+        text-align: center;
+        justify-items: center;
+        
+        margin-right: 0px;
+    }
+
+    .fatec-c {
+        margin-bottom: 50px;
+    }
+
+    
+
+}
+
+@media (max-width: 950px) {
+    .imag img {
+        display: none;
+    }
+
+
+    .text p {
+        text-align: center;
+        margin-left: 30px;
+        margin-right: 0px;
+    }
+
+    .search {
+        justify-content: center;
+        align-items: center;
+    }
+
+    .senac-c {
+        text-align: center;
+        justify-content: center;
+        margin-left: 0px;
+        margin-right: 0px;
+        
+    }
+
+    .senac-c img {
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+
+    .senai-c {
+        text-align: center;
+        justify-content: center;
+    }
+
+    .senai-c img {
+        margin-left: 0px;
+        margin-right: 0px;
+
+    }
+
+    aside article {
+        display: block;
+    }
+    
+   
+
+@media (max-width: 780px) {
+    #Dev {
+        font-size: 50px;
+        text-align: center;
+        margin-right: 0px;
+        margin-left: 0px;
+    }
+
+    .text p {
+        text-align: center;
+        margin-left: 0px;
+        margin-right: 0px;
+        margin: 20px;
+        
+    }
+
+    aside article {
+        display: block;
+    }
+
+    #articl {
+        display: block;
+    }
+
+    .senac-c {
+        margin-top: 50px;
+
+    }
+
+    #faixa-salarial h1 {
+        font-size: 50px;
+        margin: 10px;
+    }
+
+    #articlo {
+        display: block;
+    }
+
+    .dia {
+        margin: 20px;
+    }
+
+    .empres {
+        margin: 20px;
+    }
+
+
+    
+}}
+
+
+@media (max-width: 482px) {
+    #Dev {
+        font-size: 40px;
+    
+    }
+
+    .text p {
+        font-size: 20px;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+    aside h1 {
+        font-size: 35px;
+    }
+
+    aside p {
+        font-size: 17px;
+    }
+
+    #facul h1 {
+        font-size: 30px;
+    }
+
+    #facul p {
+        font-size: 17px;
+    }
+
+    * {
+        margin-right: 0px;
+    }
+
+    .fiap-c {
+        justify-content: center;
+        text-align: center;
+        margin-right: 0px;
+        margin-right: 0px;
+    }
+
+    .fiap-c img {
+        margin-right: 0px;
+    }
+    
+
+    #cur h1 {
+        font-size: 40px;
+    }
+
+    #faixa-salarial h1 {
+        font-size: 40px;
+    }
+
+    h3 {
+        font-size: 20px;
+        margin: 10px;
+    }
+
+    #faixa-salarial img {
+        margin-right: 0px;
+    }
+
+}
